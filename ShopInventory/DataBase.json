@@ -1,0 +1,34 @@
+[
+  {
+    "$type": "ShopInventory.Phone, ShopInventory",
+    "ScreenSize": 6.1,
+    "Name": "iPhone 15",
+    "Price": 799.99,
+    "Brand": "Apple"
+  },
+  {
+    "$type": "ShopInventory.Tablet, ShopInventory",
+    "ScreenSize": 11.0,
+    "Name": "iPad Air",
+    "Price": 899.99,
+    "Brand": "Apple"
+  },
+  {
+    "$type": "ShopInventory.Desktop, ShopInventory",
+    "CPU": "Intel i5",
+    "RAM": 16,
+    "ScreenSize": 0.0,
+    "Name": "Legend",
+    "Price": 599.99,
+    "Brand": "GIRIGS"
+  },
+  {
+    "$type": "ShopInventory.Laptop, ShopInventory",
+    "CPU": "Intel i5",
+    "RAM": 16,
+    "ScreenSize": 15.6,
+    "Name": "GF63 Thin 8RCS",
+    "Price": 699.99,
+    "Brand": "MSI"
+  }
+]

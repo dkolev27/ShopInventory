@@ -1,0 +1,14 @@
+D:\Projects\C#\ShopInventory\bin\Debug\ShopInventory.exe.config
+D:\Projects\C#\ShopInventory\bin\Debug\ShopInventory.exe
+D:\Projects\C#\ShopInventory\bin\Debug\ShopInventory.pdb
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.csproj.AssemblyReference.cache
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.Form1.resources
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.Properties.Resources.resources
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.csproj.GenerateResource.cache
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.csproj.CoreCompileInputs.cache
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.exe
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.pdb
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInventory.exe.config
+D:\Projects\C#\ShopInventory\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\C#\ShopInventory\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\C#\ShopInventory\obj\Debug\ShopInve.4F4B1489.Up2Date

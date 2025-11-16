@@ -1,0 +1,66 @@
+[
+  {
+    "$type": "ShopInventory.Phone, ShopInventory",
+    "Name": "iPhone 15",
+    "Price": 799.99,
+    "Brand": "Apple",
+    "ScreenSize": 6.1
+  },
+  {
+    "$type": "ShopInventory.Tablet, ShopInventory",
+    "Name": "iPad Air",
+    "Price": 899.99,
+    "Brand": "Apple",
+    "ScreenSize": 11.0
+  },
+  {
+    "$type": "ShopInventory.Desktop, ShopInventory",
+    "CPU": "Intel i5",
+    "RAM": 16,
+    "Name": "Legend",
+    "Price": 599.99,
+    "Brand": "GIRIGS",
+    "ScreenSize": 0.0
+  },
+  {
+    "$type": "ShopInventory.Laptop, ShopInventory",
+    "CPU": "Intel i5",
+    "RAM": 16,
+    "Name": "GF63 Thin 8RCS",
+    "Price": 699.99,
+    "Brand": "MSI",
+    "ScreenSize": 15.6
+  },
+  {
+    "$type": "ShopInventory.Phone, ShopInventory",
+    "Name": "Galaxy S24",
+    "Price": 999.99,
+    "Brand": "Samsung",
+    "ScreenSize": 6.1
+  },
+  {
+    "$type": "ShopInventory.Tablet, ShopInventory",
+    "Name": "Galaxy Tab S10",
+    "Price": 1099.99,
+    "Brand": "Samsung",
+    "ScreenSize": 12.1
+  },
+  {
+    "$type": "ShopInventory.Desktop, ShopInventory",
+    "CPU": "Intel Core i5-8300H (Coffie Lake)",
+    "RAM": 16,
+    "Name": "Legend",
+    "Price": 0.0,
+    "Brand": "GRIGS",
+    "ScreenSize": 0.0
+  },
+  {
+    "$type": "ShopInventory.Laptop, ShopInventory",
+    "CPU": "Intel Core i7-8750H (Coffie Lake)",
+    "RAM": 32,
+    "Name": "Legion",
+    "Price": 1299.99,
+    "Brand": "Lenovo",
+    "ScreenSize": 15.6
+  }
+]
